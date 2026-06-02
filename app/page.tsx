@@ -174,9 +174,7 @@ export default function AuthPage() {
               角色：{userRole === 'dispatcher' ? '派單者' : '司機'}
             </div>
 
-            <div className="mt-8 text-xs text-zinc-400 dark:text-zinc-500">
-              MVP 測試版本<br />後續功能開發中
-            </div>
+
           </div>
         </div>
       </div>
@@ -307,7 +305,7 @@ export default function AuthPage() {
           </div>
         </div>
 
-        <p className="text-center text-xs text-zinc-400 dark:text-zinc-500 mt-8">僅供 dodocar MVP 測試使用</p>
+
       </div>
     </div>
   )
