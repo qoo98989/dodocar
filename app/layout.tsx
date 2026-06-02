@@ -13,7 +13,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "dodocar - 白牌司機接單平台",
+  title: "dodocar - 自助接單物流平台",
   description: "簡單快速的物流媒合平台",
 };
 
